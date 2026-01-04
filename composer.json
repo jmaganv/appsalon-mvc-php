@@ -1,0 +1,24 @@
+{
+    "name": "j-magan/sist-citas",
+    "description": "Proyecto php-mvc-sass - gulp",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "MVC\\": "./",
+            "Controllers\\": "./controllers",
+            "Model\\": "./models",
+            "Classes\\": "./classes"
+
+        }
+    },
+    "authors": [
+        {
+            "name": "Jose Manuel",
+            "email": "maganvasquezjose@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}

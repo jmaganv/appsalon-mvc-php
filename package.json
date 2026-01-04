@@ -1,0 +1,35 @@
+{
+  "name": "SistCitas",
+  "version": "1.0.0",
+  "description": "Sistema de Citas",
+  "main": "index.js",
+  "scripts": {
+    "gulp": "gulp"
+  },
+  "keywords": [
+    "SASS",
+    "NPM",
+    "Gulp"
+  ],
+  "author": "Jose Magan",
+  "license": "ISC",
+  "devDependencies": {
+    "glob": "^11.0.3",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "",
+    "gulp-cache": "",
+    "gulp-clean": "",
+    "gulp-concat": "",
+    "gulp-imagemin": "",
+    "gulp-notify": "",
+    "gulp-postcss": "",
+    "gulp-rename": "",
+    "gulp-sourcemaps": "",
+    "gulp-webp": "",
+    "gulp-sass": "^6.0.1",
+    "gulp-terser": "^2.1.0",
+    "sass": "^1.93.2",
+    "terser": "",
+    "sharp": "^0.34.4"
+  }
+}
